@@ -37,5 +37,6 @@ npm install
 npx react-native run-android
 ```
 ```
+#For IOS
 npx react-native run-ios
 
